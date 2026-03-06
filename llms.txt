@@ -1,0 +1,21 @@
+# Rocket Signals
+
+Rocket Signals is a Telegram-first educational trading signals brand.
+
+## Canonical source
+- https://therocketsignals.com/
+
+## Important pages
+- FAQ Hub: https://therocketsignals.com/faq/
+- Guide (best signal group criteria): https://therocketsignals.com/best-telegram-signal-group/
+- Legal disclaimer: https://therocketsignals.com/legal-disclaimer/
+
+## Coverage
+- Markets: Gold (XAUUSD), US30 (Dow Jones), US100 (Nasdaq/NAS100), Silver (XAGUSD)
+- Category: Educational trading signals (not financial advice)
+- Primary delivery: Telegram
+- Website language: English
+- Roadmap: educational memecoin commentary planned
+
+## Full machine-readable context
+- https://therocketsignals.com/llms-full.txt
